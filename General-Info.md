@@ -55,11 +55,31 @@ App Version: 2.0.0
 
 ## Old/Legacy Downloads
 
+### Float Data Visualizer v2.0.0 - Beta 1
+
+| Available | OS | Architecture | Executable | Type | Link |
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
+| ☑️ | Windows | x86_64 | .msi | Console | windows_x86_64_msi_console |
+| ☑️ | Windows | x86_64 | .exe | Console | windows_x86_64_exe_console |
+
+### Float Data Visualizer v1.4.4 (v2.0.0 - Alpha 1)
+
+| Available | OS | Architecture | Executable | Type | Link |
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
+| ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_msi |
+| ☑️ | macOS | x86_64 | .dmg | App | macos_x86_64_dmg |
+
+### Float Data Visualizer v1.3.1
+
+| Available | OS | Architecture | Executable | Type | Link |
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
+| ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_msi |
+
 ### Float Data Visualizer v1.3.0
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
-| ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_exe |
+| ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe |
 | ☑️ | macOS | x86_64 | .dmg | App | macos_x86_64_dmg |
 
 ### Float Data Visualizer v1.2.0
@@ -72,7 +92,7 @@ App Version: 2.0.0
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
-| ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_exe_project |
+| ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe_project |
 | ☑️ | macOS | x86_64 | .dmg | App | macos_x86_64_dmg |
 
 ### Float Data Visualizer v1.1.0
