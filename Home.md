@@ -20,5 +20,10 @@ Welcome to the _**FloatDataVisualizer Wiki**_ where you can find answers to your
 3. Table Tab
 4. Graph Tabs
 
+## Bugs & Features
+1. Bug Report
+2. Feature Request
+
 ## Other
-1. [Technologies]()
+1. [Author]()
+2. [Technologies]()
