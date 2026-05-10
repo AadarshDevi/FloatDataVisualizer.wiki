@@ -29,28 +29,28 @@ App Version: 2.0.0
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
 | ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_msi |
-| ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe |
 | ❌ | Windows | x86_64 | .msi | Console | windows_x86_64_msi_console |
+| ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe |
 | ❌ | Windows | x86_64 | .exe | Console | windows_x86_64_exe_console |
 | ❌ | Windows | ARM | .msi | App | windows_arm_msi |
-| ❌ | Windows | ARM | .exe | App | windows_arm_msi |
 | ❌ | Windows | ARM | .msi | Console | windows_arm_msi_console |
-| ❌ | Windows | ARM | .exe | Console | windows_arm_msi_console |
+| ❌ | Windows | ARM | .exe | App | windows_arm_exe |
+| ❌ | Windows | ARM | .exe | Console | windows_arm_exe_console |
 | ☑️ | macOS | x86_64 | .dmg | App | macos_x86_64_dmg |
-| ❌ | macOS | ARM | .dmg | App | macos_arm_dmg |
 | ❌ | macOS | x86_64 | .dmg | Console | macos_x86_64_dmg_console |
+| ❌ | macOS | ARM | .dmg | App | macos_arm_dmg |
 | ❌ | macOS | ARM | .dmg | Console | macos_arm_dmg_console |
 | ☑️ | Debian Based Linux | x86_64 | .deb | App | debian_x86_64_deb |
-| ❌ | Debian Based Linux | ARM | .deb | App | debian_arm_deb |
 | ❌ | Debian Based Linux | x86_64 | .deb | Console | debian_x86_64_deb_console |
+| ❌ | Debian Based Linux | ARM | .deb | App | debian_arm_deb |
 | ❌ | Debian Based Linux | ARM | .deb | Console | debian_arm_deb_console |
 | ☑️ | Red Hat Based Linux | x86_64 | .rpm | App | red_hat_x86_64_rpm |
-| ❌ | Red Hat Based Linux | ARM | .rpm | App | red_hat_arm_rpm |
 | ❌ | Red Hat Based Linux | x86_64 | .rpm | Console | red_hat_x86_64_rpm_console |
+| ❌ | Red Hat Based Linux | ARM | .rpm | App | red_hat_arm_rpm |
 | ❌ | Red Hat Based Linux | ARM | .rpm | Console | red_hat_arm_rpm_console |
 | ❌ | Linux | x86_64 | AppImage | App | linux_x86_64_appimage |
-| ❌ | Linux | ARM | AppImage | App | linux_arm_appimage |
 | ❌ | Linux | x86_64 | AppImage | Console | linux_x86_64_appimage_console |
+| ❌ | Linux | ARM | AppImage | App | linux_arm_appimage |
 | ❌ | Linux | ARM | AppImage | Console | linux_arm_appimage_console |
 
 ## Old/Legacy Downloads
