@@ -5,6 +5,6 @@
 
 ## Deleting all Connections
 
-## Viewing Data Types
+## Viewing Recorded Data Types
 
 ## 
