@@ -21,7 +21,7 @@ App Version: 2.0.0
 | ❌ | Linux | ARM | AppImage | App | linux_arm_appimage |
 
 
-## Latest All Downloads
+## All Latest Downloads
 
 App Version: 2.0.0
 
