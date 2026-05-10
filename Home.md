@@ -1,4 +1,3 @@
-# FloatDataVisualizer Wiki
 
 Welcome to the _**FloatDataVisualizer Wiki**_ where you can find answers to your questions and problems.
 
