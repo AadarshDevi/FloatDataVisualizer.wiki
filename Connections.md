@@ -1,4 +1,3 @@
-# Connection
 
 ## Creating a Connection
 
