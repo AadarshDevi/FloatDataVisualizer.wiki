@@ -3,7 +3,7 @@
 
 For majority of people, they can click the link below to install the app. The table shows the OS, and architecture for your device.
 
-App Version: 2.0.0
+Float Data Visualizer v2.0.0 - Beta 1 Multiplatform
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
@@ -23,8 +23,7 @@ App Version: 2.0.0
 
 ## All Latest Downloads
 
-App Version: 2.0.0
-
+Float Data Visualizer v2.0.0 - Beta 1 Multiplatform
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
@@ -53,7 +52,31 @@ App Version: 2.0.0
 | ❌ | Linux | ARM | AppImage | App | linux_arm_appimage |
 | ❌ | Linux | ARM | AppImage | Console | linux_arm_appimage_console |
 
-## Old/Legacy Downloads
+## All Downloads
+
+### Float Data Visualizer v2.0.0 - Beta 1 Multiplatform
+
+| Available | OS | Architecture | Executable | Type | Link |
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
+| ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_msi |
+| ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe |
+| ☑️ | macOS | x86_64 | .dmg | App | macos_x86_64_dmg |
+| ☑️ | Debian Based Linux | x86_64 | .deb | App | debian_x86_64_deb |
+| ☑️ | Red Hat Based Linux | x86_64 | .rpm | App | red_hat_x86_64_rpm |
+
+### Float Data Visualizer v2.0.0 - Beta 1 Patch 2
+
+| Available | OS | Architecture | Executable | Type | Link |
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
+| ☑️ | Windows | x86_64 | .msi | Console | windows_x86_64_msi_console |
+| ☑️ | Windows | x86_64 | .exe | Console | windows_x86_64_exe_console |
+
+### Float Data Visualizer v2.0.0 - Beta 1 Patch 1
+
+| Available | OS | Architecture | Executable | Type | Link |
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
+| ☑️ | Windows | x86_64 | .msi | Console | windows_x86_64_msi_console |
+| ☑️ | Windows | x86_64 | .exe | Console | windows_x86_64_exe_console |
 
 ### Float Data Visualizer v2.0.0 - Beta 1
 
