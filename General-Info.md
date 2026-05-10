@@ -115,7 +115,7 @@ Float Data Visualizer v2.0.0 - Beta 1 Multiplatform
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
-| ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe_project |
+| ☑️ | Windows | x86_64 | .exe | Project | windows_x86_64_exe_project |
 | ☑️ | macOS | x86_64 | .dmg | App | macos_x86_64_dmg |
 
 ### Float Data Visualizer v1.1.0
