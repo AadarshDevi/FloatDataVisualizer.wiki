@@ -3,7 +3,7 @@
 
 For majority of people, they can click the link below to install the app. The table shows the OS, and architecture for your device.
 
-Float Data Visualizer v2.0.0 - Beta 1 Multiplatform
+_**Float Data Visualizer v2.0.0 - Beta 1 Multiplatform**_
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
@@ -20,10 +20,9 @@ Float Data Visualizer v2.0.0 - Beta 1 Multiplatform
 | ❌ | Linux | x86_64 | AppImage | App | linux_x86_64_appimage |
 | ❌ | Linux | ARM | AppImage | App | linux_arm_appimage |
 
-
 ## All Latest Downloads
 
-Float Data Visualizer v2.0.0 - Beta 1 Multiplatform
+_**Float Data Visualizer v2.0.0 - Beta 1 Multiplatform**_
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
