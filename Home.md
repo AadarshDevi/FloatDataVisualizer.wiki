@@ -4,7 +4,7 @@ Welcome to the _**FloatDataVisualizer Wiki**_ where you can find answers to your
 # Table of Contents
 
 ## General
-1. [Download]()
+1. [Download](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/General-Info#latest-downloads)
 
 ## [Connections Page](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Connections)
 1. [Communication with Float Receiver]()
