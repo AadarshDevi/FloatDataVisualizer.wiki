@@ -55,4 +55,13 @@ App Version: 2.0.0
 
 ## Old/Legacy Downloads
 
-Will be updated in the future.
+| Available | App Version | OS | Architecture | Executable | Type | Link |
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
+| ☑️ | 1.0.0 | Windows | x86_64 | .exe | Project | windows_x86_64_exe |
+| ☑️ | 1.0.0 | Windows | x86_64 | .exe | Project | windows_x86_64_exe |
+| ☑️ |  | Windows | x86_64 | .msi | App | windows_x86_64_msi |
+| ☑️ |  | Windows | x86_64 | .msi | App | windows_x86_64_msi |
+| ☑️ |  | Windows | x86_64 | .msi | App | windows_x86_64_msi |
+| ☑️ |  | Windows | x86_64 | .msi | App | windows_x86_64_msi |
+| ☑️ |  | Windows | x86_64 | .msi | App | windows_x86_64_msi |
+| ☑️ |  | Windows | x86_64 | .msi | App | windows_x86_64_msi |
