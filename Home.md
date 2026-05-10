@@ -1,6 +1,8 @@
 
 Welcome to the _**FloatDataVisualizer Wiki**_ where you can find answers to your questions and problems.
 
+The wiki is available offline in the app.
+
 # Table of Contents
 
 ## General
