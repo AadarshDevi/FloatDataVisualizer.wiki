@@ -6,7 +6,7 @@ For majority of people, they can click the link below to install the app. The ta
 App Version: 2.0.0
 
 | Available | OS | Architecture | Executable | Type | Link |
-|:---------:|:--:|:------------:|:----------:|:----:|:----:|
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
 | ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_msi |
 | ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe |
 | ❌ | Windows | ARM | .msi | App | windows_arm_msi |
@@ -27,7 +27,7 @@ App Version: 2.0.0
 
 
 | Available | OS | Architecture | Executable | Type | Link |
-|:---------:|:--:|:------------:|:----------:|:----:|:----:|
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
 | ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_msi |
 | ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe |
 | ❌ | Windows | x86_64 | .msi | Console | windows_x86_64_msi_console |
