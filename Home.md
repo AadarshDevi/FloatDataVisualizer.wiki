@@ -1,6 +1,6 @@
 # FloatDataVisualizer Wiki
 
-Welcome to the FloatDataVisualizer Wiki where you can find answers to your questions and problems.
+Welcome to the _**FloatDataVisualizer Wiki**_ where you can find answers to your questions and problems.
 
 # Table of Contents
 
