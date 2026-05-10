@@ -1,5 +1,5 @@
 
-[/t<<< Home]()
+[<<< Home](https://github.com/AadarshDevi/FloatDataVisualizer/wiki)
 
 ## Creating a Connection
 
