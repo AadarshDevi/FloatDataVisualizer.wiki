@@ -7,4 +7,4 @@
 
 ## Viewing Recorded Data Types
 
-## 
+## Auto Connecting a Connection
