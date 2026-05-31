@@ -31,7 +31,7 @@ _**Float Data Visualizer v2.0.0 - Patch 2**_
 
 ## All Latest Downloads
 
-_**Float Data Visualizer v2.0.0 - Beta 1 Multiplatform**_
+_**Float Data Visualizer v2.0.0 - Patch 2**_
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
@@ -61,7 +61,6 @@ _**Float Data Visualizer v2.0.0 - Beta 1 Multiplatform**_
 | ❌ | Linux | ARM | AppImage | Console | linux_arm_appimage_console |
 
 ## All Downloads
-
 
 _**Float Data Visualizer v2.0.0 - Patch 2**_
 
