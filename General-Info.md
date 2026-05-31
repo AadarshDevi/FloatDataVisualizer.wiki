@@ -12,8 +12,7 @@ There are a few type of the app in the tables below.
 
 For majority of people, they can click the link below to install the app. The table shows the OS, and architecture for your device.
 
-
-_**Float Data Visualizer v2.0.0 - Patch 2**_
+### _**Float Data Visualizer v2.0.0 - Patch 2**_
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
@@ -31,7 +30,7 @@ _**Float Data Visualizer v2.0.0 - Patch 2**_
 
 ## All Latest Downloads
 
-_**Float Data Visualizer v2.0.0 - Patch 2**_
+### _**Float Data Visualizer v2.0.0 - Patch 2**_
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
@@ -62,7 +61,7 @@ _**Float Data Visualizer v2.0.0 - Patch 2**_
 
 ## All Downloads
 
-_**Float Data Visualizer v2.0.0 - Patch 2**_
+### _**Float Data Visualizer v2.0.0 - Patch 2**_
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
