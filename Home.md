@@ -6,7 +6,7 @@ The wiki is not yet available offline in the app.
 # Table of Contents
 
 ## General
-1. [Download](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/General-Info#latest-downloads)
+1. [Download](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Downloads#latest-downloads)
 
 ## [Connections Page](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Connections)
 1. [Communication with Float Receiver]()
