@@ -12,22 +12,22 @@ There are a few type of the app in the tables below.
 
 For majority of people, they can click the link below to install the app. The table shows the OS, and architecture for your device.
 
-_**Float Data Visualizer v2.0.0 - Beta 1 Multiplatform**_
+
+_**Float Data Visualizer v2.0.0 - Patch 2**_
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
-| ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_msi |
-| ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe |
-| ❌ | Windows | ARM | .msi | App | windows_arm_msi |
-| ❌ | Windows | ARM | .exe | App | windows_arm_msi |
-| ☑️ | macOS | x86_64 | .dmg | App | macos_x86_64_dmg |
-| ❌ | macOS | ARM | .dmg | App | macos_arm_dmg |
-| ☑️ | Debian Based Linux | x86_64 | .deb | App | debian_x86_64_deb |
-| ❌ | Debian Based Linux | ARM | .deb | App | debian_arm_deb |
-| ☑️ | Red Hat Based Linux | x86_64 | .rpm | App | red_hat_x86_64_rpm |
-| ❌ | Red Hat Based Linux | ARM | .rpm | App | red_hat_arm_rpm |
-| ❌ | Linux | x86_64 | AppImage | App | linux_x86_64_appimage |
-| ❌ | Linux | ARM | AppImage | App | linux_arm_appimage |
+| ☑️ | Windows | x86_64 | .msi | App | [windows_x86_64_msi](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64.msi) |
+| ☑️ | Windows | x86_64 | .msi | Console | [windows_x86_64_msi_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64_Console.msi) |
+| ☑️ | Windows | x86_64 | .exe | App | [windows_x86_64_exe](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64.exe) |
+| ☑️ | Windows | x86_64 | .exe | Console | [windows_x86_64_exe_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64_Console.exe) |
+| ☑️ | macOS | x86_64 | .dmg | App | [macos_x86_64_dmg](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_macOS_x86_64.dmg) |
+| ☑️ | macOS | ARM | .dmg | App | [macos_arm_dmg](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_macOS_ARM.dmg) |
+| ☑️ | Debian Based Linux | x86_64 | .deb | App | [debian_x86_64_deb](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_debian_x86_64.deb) |
+| ☑️ | Debian Based Linux | x86_64 | .deb | Console | [debian_x86_64_deb_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_debian_x86_64_Console.deb) |
+| ☑️ | Red Hat Based Linux | x86_64 | .rpm | App | [red_hat_x86_64_rpm](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_red_hat_x86_64.rpm) |
+| ☑️ | Red Hat Based Linux | x86_64 | .rpm | Console | [red_hat_x86_64_rpm_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_red_hat_x86_64_Console.rpm) |
+
 
 ## All Latest Downloads
 
@@ -35,24 +35,24 @@ _**Float Data Visualizer v2.0.0 - Beta 1 Multiplatform**_
 
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
-| ☑️ | Windows | x86_64 | .msi | App | windows_x86_64_msi |
-| ❌ | Windows | x86_64 | .msi | Console | windows_x86_64_msi_console |
-| ☑️ | Windows | x86_64 | .exe | App | windows_x86_64_exe |
-| ❌ | Windows | x86_64 | .exe | Console | windows_x86_64_exe_console |
+| ☑️ | Windows | x86_64 | .msi | App | [windows_x86_64_msi](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64.msi) |
+| ☑️ | Windows | x86_64 | .msi | Console | [windows_x86_64_msi_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64_Console.msi) |
+| ☑️ | Windows | x86_64 | .exe | App | [windows_x86_64_exe](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64.exe) |
+| ☑️ | Windows | x86_64 | .exe | Console | [windows_x86_64_exe_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64_Console.exe) |
 | ❌ | Windows | ARM | .msi | App | windows_arm_msi |
 | ❌ | Windows | ARM | .msi | Console | windows_arm_msi_console |
 | ❌ | Windows | ARM | .exe | App | windows_arm_exe |
 | ❌ | Windows | ARM | .exe | Console | windows_arm_exe_console |
-| ☑️ | macOS | x86_64 | .dmg | App | macos_x86_64_dmg |
-| ❌ | macOS | x86_64 | .dmg | Console | macos_x86_64_dmg_console |
-| ❌ | macOS | ARM | .dmg | App | macos_arm_dmg |
-| ❌ | macOS | ARM | .dmg | Console | macos_arm_dmg_console |
-| ☑️ | Debian Based Linux | x86_64 | .deb | App | debian_x86_64_deb |
-| ❌ | Debian Based Linux | x86_64 | .deb | Console | debian_x86_64_deb_console |
+| ☑️ | macOS | x86_64 | .dmg | App | [macos_x86_64_dmg](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_macOS_x86_64.dmg) |
+| ❌ | macOS | x86_64 | .dmg | Console | - |
+| ☑️ | macOS | ARM | .dmg | App | [macos_arm_dmg](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_macOS_ARM.dmg) |
+| ❌ | macOS | ARM | .dmg | Console | - |
+| ☑️ | Debian Based Linux | x86_64 | .deb | App | [debian_x86_64_deb](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_debian_x86_64.deb) |
+| ☑️ | Debian Based Linux | x86_64 | .deb | Console | [debian_x86_64_deb_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_debian_x86_64_Console.deb) |
 | ❌ | Debian Based Linux | ARM | .deb | App | debian_arm_deb |
 | ❌ | Debian Based Linux | ARM | .deb | Console | debian_arm_deb_console |
-| ☑️ | Red Hat Based Linux | x86_64 | .rpm | App | red_hat_x86_64_rpm |
-| ❌ | Red Hat Based Linux | x86_64 | .rpm | Console | red_hat_x86_64_rpm_console |
+| ☑️ | Red Hat Based Linux | x86_64 | .rpm | App | [red_hat_x86_64_rpm](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_red_hat_x86_64.rpm) |
+| ☑️ | Red Hat Based Linux | x86_64 | .rpm | Console | [red_hat_x86_64_rpm_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_red_hat_x86_64_Console.rpm) |
 | ❌ | Red Hat Based Linux | ARM | .rpm | App | red_hat_arm_rpm |
 | ❌ | Red Hat Based Linux | ARM | .rpm | Console | red_hat_arm_rpm_console |
 | ❌ | Linux | x86_64 | AppImage | App | linux_x86_64_appimage |
@@ -61,6 +61,22 @@ _**Float Data Visualizer v2.0.0 - Beta 1 Multiplatform**_
 | ❌ | Linux | ARM | AppImage | Console | linux_arm_appimage_console |
 
 ## All Downloads
+
+
+_**Float Data Visualizer v2.0.0 - Patch 2**_
+
+| Available | OS | Architecture | Executable | Type | Link |
+|:---------:|:---|:-------------|:-----------|:-----|:-----|
+| ☑️ | Windows | x86_64 | .msi | App | [windows_x86_64_msi](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64.msi) |
+| ☑️ | Windows | x86_64 | .msi | Console | [windows_x86_64_msi_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64_Console.msi) |
+| ☑️ | Windows | x86_64 | .exe | App | [windows_x86_64_exe](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64.exe) |
+| ☑️ | Windows | x86_64 | .exe | Console | [windows_x86_64_exe_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64_Console.exe) |
+| ☑️ | macOS | x86_64 | .dmg | App | [macos_x86_64_dmg](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_macOS_x86_64.dmg) |
+| ☑️ | macOS | ARM | .dmg | App | [macos_arm_dmg](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_macOS_ARM.dmg) |
+| ☑️ | Debian Based Linux | x86_64 | .deb | App | [debian_x86_64_deb](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_debian_x86_64.deb) |
+| ☑️ | Debian Based Linux | x86_64 | .deb | Console | [debian_x86_64_deb_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_debian_x86_64_Console.deb) |
+| ☑️ | Red Hat Based Linux | x86_64 | .rpm | App | [red_hat_x86_64_rpm](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_red_hat_x86_64.rpm) |
+| ☑️ | Red Hat Based Linux | x86_64 | .rpm | Console | [red_hat_x86_64_rpm_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_red_hat_x86_64_Console.rpm) |
 
 ### Float Data Visualizer v2.0.0 - Beta 1 Multiplatform
 
