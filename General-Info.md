@@ -17,15 +17,11 @@ For majority of people, they can click the link below to install the app. The ta
 | Available | OS | Architecture | Executable | Type | Link |
 |:---------:|:---|:-------------|:-----------|:-----|:-----|
 | ☑️ | Windows | x86_64 | .msi | App | [windows_x86_64_msi](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64.msi) |
-| ☑️ | Windows | x86_64 | .msi | Console | [windows_x86_64_msi_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64_Console.msi) |
 | ☑️ | Windows | x86_64 | .exe | App | [windows_x86_64_exe](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64.exe) |
-| ☑️ | Windows | x86_64 | .exe | Console | [windows_x86_64_exe_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_win11_x86_64_Console.exe) |
 | ☑️ | macOS | x86_64 | .dmg | App | [macos_x86_64_dmg](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_macOS_x86_64.dmg) |
 | ☑️ | macOS | ARM | .dmg | App | [macos_arm_dmg](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_macOS_ARM.dmg) |
 | ☑️ | Debian Based Linux | x86_64 | .deb | App | [debian_x86_64_deb](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_debian_x86_64.deb) |
-| ☑️ | Debian Based Linux | x86_64 | .deb | Console | [debian_x86_64_deb_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_debian_x86_64_Console.deb) |
 | ☑️ | Red Hat Based Linux | x86_64 | .rpm | App | [red_hat_x86_64_rpm](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_red_hat_x86_64.rpm) |
-| ☑️ | Red Hat Based Linux | x86_64 | .rpm | Console | [red_hat_x86_64_rpm_console](https://github.com/AadarshDevi/FloatDataVisualizer/releases/download/v2.0.0/FloatDataVisualizer_v2_0_0_red_hat_x86_64_Console.rpm) |
 
 
 ## All Latest Downloads
