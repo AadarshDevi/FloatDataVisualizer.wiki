@@ -5,27 +5,54 @@ The wiki is not yet available offline in the app.
 
 # Table of Contents
 
-## General
-1. [Download](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Downloads#latest-downloads)
+## Getting Started
 
-## [Connections Page](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Connections)
-1. [Communication with Float Receiver]()
-2. [Create a Connection](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Connections#creating-a-connection)
-3. [Delete a Connection](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Connections#deleting-a-connection)
-4. [Delete all Connections](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Connections#deleting-all-connections)
-5. [View Recorded Data Types](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Connections#viewing-recorded-data-types)
-6. [Auto Connecting a Connection](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Connections#auto-connecting-a-connection)
-
-## Grapher Page
-1. Config Tab
-2. Terminal Tab
-3. Table Tab
-4. Graph Tabs
+1. Download & Installation
+2. Get to know the App
+2. Create a Connection
+3. Use the Connection
+4. Collect Data
+5. Getting help
 
 ## Bugs & Features
+
 1. Bug Report
 2. Feature Request
 
-## Other
-1. [Author]()
-2. [Technologies]()
+## General
+
+1. Tech Stack and Inner Workings
+2. Download
+3. About
+
+## App Page
+
+1. Connections Page
+2. Editor Page
+3. Grapher Page
+
+## Float Connection
+
+1. Basic Info
+2. View Recorded Data Info
+3. Create a Connection
+4. Edit a Connection
+5. Rename a Connection
+6. Delete a Connection
+7. Delete all Connections
+8. Import Connection
+9. Import many Connections
+10. Export Connections
+11. Export All Connections
+12. Open a Connection
+
+## Grapher Page
+
+1. Tabs Info
+2. Config Tab
+3. Terminal tab
+4. Table Tab
+5. Graph Tabs
+
+## Miscellaneous
+1. Change Theme
