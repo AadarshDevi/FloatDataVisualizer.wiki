@@ -18,4 +18,19 @@ Bug Reports and Features Requests can be done in [Issues](https://github.com/Aad
    1. bug
    2. critical
 > [!NOTE]
-> User will add **_critical_** label if the user thinks the bug is ground-breaking
+> If the user thinks the bug is ground-breaking, add **_critical_** label
+
+### Feature Request
+
+When using the app, if the user feels like a feature would be helpful addition to the app, they can
+create a feature request.
+
+1. Go to [Issues](https://github.com/AadarshDevi/FloatDataVisualizer/issues)
+2. Click **New Issue**
+3. Give the **Title** for the Feature
+4. Explain 
+   1. what will the feature will do
+   2. How is it helpful to the user
+5. Once everything is set, add the below labels
+   1. feature
+   2. request
