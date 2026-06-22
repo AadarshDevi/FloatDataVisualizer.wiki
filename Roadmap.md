@@ -59,4 +59,37 @@ create a feature request.
    1. feature
    2. request
 
-## Roadmap
+## Future Updates
+
+### Update 2.1
+
+> [!NOTE]
+> Corresponding [Issue #44](https://github.com/AadarshDevi/FloatDataVisualizer/issues/44)
+
+Improve the convenience of use the FDV App. User will be able to do below things to their Float Connections:
+
+1. Edit
+2. Rename
+3. Import
+4. Import All
+5. Export
+6. Export All
+7. Open
+
+### Update 2.2
+
+> [!NOTE]
+> Corresponding [Issue #40](https://github.com/AadarshDevi/FloatDataVisualizer/issues/40)
+
+Create logs so devs can use it to debug bugs
+
+1. Generate
+2. View
+3. Export
+
+### Update 2.3
+
+> [!NOTE]
+> Corresponding [Issue #50](https://github.com/AadarshDevi/FloatDataVisualizer/issues/50)
+
+A User manual that is offline and in the app itself. Users don't have to leave the app.
