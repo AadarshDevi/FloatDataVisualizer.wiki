@@ -26,7 +26,7 @@ Process: Something that happens
 6. [![limbo](https://img.shields.io/badge/label-limbo-cecd7a)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/limbo) the feature might be added / bug might be fixed
 
 Dev Labels: Labels useful for the Dev
-1. process: Some internal restructure, code fixing, etc
+1. [![process](https://img.shields.io/badge/label-process-039459)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/process) Some internal restructure, code fixing, etc
 
 ### Bug Report
 
