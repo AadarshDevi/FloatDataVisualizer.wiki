@@ -9,7 +9,7 @@ When creating [Issues](https://github.com/AadarshDevi/FloatDataVisualizer/issues
 the labels associated with the issue. You can find the labels and their descriptions [here](https://github.com/AadarshDevi/FloatDataVisualizer/labels).
 
 Issues: Users come here for these
-1. [![bug]](https://github.com/AadarshDevi/FloatDataVisualizer/labels/bug): user finds something abnormal
+1. [![bug](https://img.shields.io/badge/label-enhancement-purple)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/bug): user finds something abnormal
    - critical: If the bug found is ground-breaking
 2. feature: User requests a feature in the app that might be useful
 3. help: User is asking for help related to the app
