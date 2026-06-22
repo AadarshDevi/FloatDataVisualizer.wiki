@@ -12,18 +12,18 @@ Issues: Users come here for these
 1. [![bug](https://img.shields.io/badge/label-bug-b60205)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/bug) user finds something abnormal
    - [![critical](https://img.shields.io/badge/label-critical-c41846)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/critical) If the bug found is ground-breaking
 2. [![feature](https://img.shields.io/badge/label-feature-5319e7)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/feature) User requests a feature in the app that might be useful
-3. [![help](https://img.shields.io/badge/help-4bd0c4)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/help) User is asking for help related to the app
+3. [![help](https://img.shields.io/badge/label-help-4bd0c4)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/help) User is asking for help related to the app
 > [!NOTE]
 > Please check out the [Float Wiki](https://github.com/AadarshDevi/FloatDataVisualizer/wiki) before requesting help.
 
 Process: Something that happens
-1. dev: the bug / feature is actively being worked on
-2. completed: bug is fixed / feature is completed
-2. shipped: bug/feature is in release
-3. tested: bug/feature is being tested
-4. willdo: the feature will be added / bug will be fixed
-5. wontdo: the feature will not be added / bug will not be fixed
-6. limbo: the feature might be added / bug might be fixed
+1. [![dev](https://img.shields.io/badge/label-dev-fbca04)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/dev) the bug / feature is actively being worked on
+2. [![completed](https://img.shields.io/badge/label-completed-89eb20)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/completed) bug is fixed / feature is completed
+2. [![shipped](https://img.shields.io/badge/label-shipped-410384)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/shipped) bug/feature is in release
+3. [![tested](https://img.shields.io/badge/label-tested-006b75)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/tested) bug/feature is being tested
+4. [![willdo](https://img.shields.io/badge/label-willdo-1d76db)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/willdo) the feature will be added / bug will be fixed
+5. [![wontdo](https://img.shields.io/badge/label-wontdo-ffffff)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/wontdo) the feature will not be added / bug will not be fixed
+6. [![limbo](https://img.shields.io/badge/label-limbo-cecd7a)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/limbo) the feature might be added / bug might be fixed
 
 Dev Labels: Labels useful for the Dev
 1. process: Some internal restructure, code fixing, etc
