@@ -9,10 +9,10 @@ The wiki is not yet available offline in the app.
 
 1. Download & Installation
 2. Get to know the App
-2. Create a Connection
-3. Use the Connection
-4. Collect Data
-5. Getting help
+3. Create a Connection
+4. Use the Connection
+5. Collect Data
+6. Getting help
 
 ## Roadmap
 
