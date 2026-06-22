@@ -64,7 +64,7 @@ create a feature request.
 ### Update 2.1
 
 > [!NOTE]
-> Corresponding [Issue #44](https://github.com/AadarshDevi/FloatDataVisualizer/issues/44)
+> [Issue #44](https://github.com/AadarshDevi/FloatDataVisualizer/issues/44)
 
 Improve the convenience of use the FDV App. User will be able to do below things to their Float Connections:
 
@@ -79,7 +79,7 @@ Improve the convenience of use the FDV App. User will be able to do below things
 ### Update 2.2
 
 > [!NOTE]
-> Corresponding [Issue #40](https://github.com/AadarshDevi/FloatDataVisualizer/issues/40)
+> [Issue #40](https://github.com/AadarshDevi/FloatDataVisualizer/issues/40)
 
 Create logs so devs can use it to debug bugs
 
@@ -90,6 +90,27 @@ Create logs so devs can use it to debug bugs
 ### Update 2.3
 
 > [!NOTE]
-> Corresponding [Issue #50](https://github.com/AadarshDevi/FloatDataVisualizer/issues/50)
+> [Issue #50](https://github.com/AadarshDevi/FloatDataVisualizer/issues/50)
 
 A User manual that is offline and in the app itself. Users don't have to leave the app.
+
+### Update 2.4
+
+> [!NOTE]
+> [Issue #66](https://github.com/AadarshDevi/FloatDataVisualizer/issues/66)
+
+Users can enable or disable auto-scrolling for the below Grapher Tabs
+
+1. Terminal
+2. Table
+
+> [!NOTE]
+> [Issue #39](https://github.com/AadarshDevi/FloatDataVisualizer/issues/39)
+
+Make the terminal tab show --verbose by setting a flag true.
+This feature will change the inner workings of teh SerialReader, DataStorage, and Grapher UI Controller classes
+
+1. verbose=true > SerialReader can send all data
+2. verbose=true > Terminal Tab will see all the texts
+3. DataStorage will become more complex
+
