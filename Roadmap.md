@@ -10,9 +10,9 @@ the labels associated with the issue. You can find the labels and their descript
 
 Issues: Users come here for these
 1. [![bug](https://img.shields.io/badge/label-bug-b60205)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/bug) user finds something abnormal
-   - [![critical](https://img.shields.io/badge/label-critical-C41846)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/bug) If the bug found is ground-breaking
-2. feature: User requests a feature in the app that might be useful
-3. help: User is asking for help related to the app
+   - [![critical](https://img.shields.io/badge/label-critical-c41846)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/critical) If the bug found is ground-breaking
+2. [![feature](https://img.shields.io/badge/label-feature-5319e7)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/feature) User requests a feature in the app that might be useful
+3. [![help](https://img.shields.io/badge/help-4bd0c4)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/help) User is asking for help related to the app
 > [!NOTE]
 > Please check out the [Float Wiki](https://github.com/AadarshDevi/FloatDataVisualizer/wiki) before requesting help.
 
