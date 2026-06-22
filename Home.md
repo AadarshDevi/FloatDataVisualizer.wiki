@@ -18,11 +18,11 @@ Welcome to the _**FloatDataVisualizer Wiki**_ where you can find answers to your
 5. Collect Data
 6. Getting help
 
-## Roadmap
+## [Communication & Getting Help](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Roadmap)
 
-1. Future Updates
-2. Bug Report
-3. Feature Request
+1. [Future Updates](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Roadmap#future-updates)
+2. [Bug Report](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Roadmap#bug-report)
+3. [Feature Request](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Roadmap#feature-request)
 
 
 ## General
