@@ -8,7 +8,7 @@ There are a few type of the app in the tables below.
 
 ## Latest Downloads
 
-For majority of people, they can click the link below to install the app. The table shows the OS, and architecture for your device.
+For the majority of people, they can click the link below to install the app. The table shows the OS, and architecture for your device.
 
 ### _**Float Data Visualizer v2.0.0 - Patch 2**_
 
