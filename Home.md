@@ -4,7 +4,8 @@ Welcome to the _**FloatDataVisualizer Wiki**_ where you can find answers to your
 > [!NOTE]
 > Currently all the important information is at the home page: [link](https://github.com/AadarshDevi/FloatDataVisualizer)
 
-The wiki is not yet available offline in the app.
+> [!NOTE]
+> The wiki is not yet available offline.
 
 # Table of Contents
 
