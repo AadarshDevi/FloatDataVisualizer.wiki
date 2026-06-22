@@ -24,6 +24,7 @@ Process: Something that happens
 4. [![willdo](https://img.shields.io/badge/label-willdo-1d76db)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/willdo) the feature will be added / bug will be fixed
 5. [![wontdo](https://img.shields.io/badge/label-wontdo-ffffff)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/wontdo) the feature will not be added / bug will not be fixed
 6. [![limbo](https://img.shields.io/badge/label-limbo-cecd7a)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/limbo) the feature might be added / bug might be fixed
+7. [![request](https://img.shields.io/badge/label-request-a3af27)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/request) A feature will be considered to be added to the app.
 
 Dev Labels: Labels useful for the Dev
 1. [![proccess](https://img.shields.io/badge/label-proccess-039459)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/proccess) Some internal restructure, code fixing, etc
@@ -39,8 +40,8 @@ Dev Labels: Labels useful for the Dev
 > [!NOTE]
 > The log file does not contain any logs. It is being worked on.
 7. Once the title and description is added, add the labels below
-   1. bug
-   2. critical
+   1. [![bug](https://img.shields.io/badge/label-bug-b60205)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/bug)
+   2. [![critical](https://img.shields.io/badge/label-critical-c41846)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/critical)
 > [!NOTE]
 > If the user thinks the bug is ground-breaking, add **_critical_** label
 
@@ -56,8 +57,8 @@ create a feature request.
    1. what will the feature will do
    2. How is it helpful to the user
 5. Once everything is set, add the below labels
-   1. feature
-   2. request
+   1. [![feature](https://img.shields.io/badge/label-feature-5319e7)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/feature)
+   2. [![request](https://img.shields.io/badge/label-request-a3af27)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/request)
 
 ## Future Updates
 
