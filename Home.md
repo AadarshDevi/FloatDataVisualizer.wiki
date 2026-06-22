@@ -14,10 +14,12 @@ The wiki is not yet available offline in the app.
 4. Collect Data
 5. Getting help
 
-## Bugs & Features
+## Roadmap
 
-1. Bug Report
-2. Feature Request
+1. Future Updates
+2. Bug Report
+3. Feature Request
+
 
 ## General
 
