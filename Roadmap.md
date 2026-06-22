@@ -15,4 +15,7 @@ Bug Reports and Features Requests can be done in [Issues](https://github.com/Aad
 > [!NOTE]
 > The log file does not contain any logs. It is being worked on.
 7. Once the title and description is added, add the labels below
-8. 
+   1. bug
+   2. critical
+> [!NOTE]
+> User will add **_critical_** label if the user thinks the bug is ground-breaking
