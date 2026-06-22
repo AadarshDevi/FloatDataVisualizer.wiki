@@ -7,7 +7,7 @@ The wiki is not yet available offline in the app.
 
 ## Getting Started
 
-1. Download & Installation
+1. [Download & Installation](https://github.com/AadarshDevi/FloatDataVisualizer/wiki/Downloads#latest-downloads)
 2. Get to know the App
 3. Create a Connection
 4. Use the Connection
