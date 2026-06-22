@@ -120,7 +120,7 @@ Users can enable or disable auto-scrolling for the below Grapher Tabs
 > [Issue #39](https://github.com/AadarshDevi/FloatDataVisualizer/issues/39)
 
 Make the terminal tab show --verbose by setting a flag true.
-This feature will change the inner workings of teh SerialReader, DataStorage, and Grapher UI Controller classes
+This feature will change the inner workings of the SerialReader, DataStorage, and Grapher UI Controller classes
 
 1. verbose=true > SerialReader can send all data
 2. verbose=true > Terminal Tab will see all the texts
