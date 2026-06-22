@@ -1,8 +1,32 @@
-# Roadmap
 
-## Bug Report & Feature Request
+## Issues
 
-Bug Reports and Features Requests can be done in [Issues](https://github.com/AadarshDevi/FloatDataVisualizer/issues).
+Bug Reports, Features Requests, and Asking for help can be done in [Issues](https://github.com/AadarshDevi/FloatDataVisualizer/issues).
+
+### Issue Labels
+
+When creating [Issues](https://github.com/AadarshDevi/FloatDataVisualizer/issues), it is important to understand
+the labels associated with the issue. You can find the labels and their descriptions [here](https://github.com/AadarshDevi/FloatDataVisualizer/labels).
+
+Issues: Users come here for these
+1. bug user finds something abnormal
+   - critical: If the bug found is ground-breaking
+2. feature: User requests a feature in the app that might be useful
+3. help: User is asking for help related to the app
+> [!NOTE]
+> Please check out the [Float Wiki](https://github.com/AadarshDevi/FloatDataVisualizer/wiki) before requesting help.
+
+Process: Something that happens
+1. dev: the bug / feature is actively being worked on
+2. completed: bug is fixed / feature is completed
+2. shipped: bug/feature is in release
+3. tested: bug/feature is being tested
+4. willdo: the feature will be added / bug will be fixed
+5. wontdo: the feature will not be added / bug will not be fixed
+6. limbo: the feature might be added / bug might be fixed
+
+Dev Labels: Labels useful for the Dev
+1. process: Some internal restructure, code fixing, etc
 
 ### Bug Report
 
@@ -34,3 +58,5 @@ create a feature request.
 5. Once everything is set, add the below labels
    1. feature
    2. request
+
+## Roadmap
