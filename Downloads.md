@@ -4,9 +4,7 @@
 There are a few type of the app in the tables below.
 1. App: The standard. This is what everyone will download.
 2. Console: Used for debugging and logging. A console will accompany the app.
-3. Project: Oldest format of the app. It is a zip file contianing all files needed to run the app as an exe.
-4. GrallVMA: The standard app but uses GraalVM instead of the JVM.
-5. GrallVMC: The console with the app but uses GraalVM instead of the JVM.
+3. Project: Oldest format of the app. It is a zip file containing all files needed to run the app as an exe.
 
 ## Latest Downloads
 
