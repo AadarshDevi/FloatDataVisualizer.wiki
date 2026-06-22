@@ -60,6 +60,17 @@ create a feature request.
    1. [![feature](https://img.shields.io/badge/label-feature-5319e7)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/feature)
    2. [![request](https://img.shields.io/badge/label-request-a3af27)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/request)
 
+### Asking for Help
+
+Read the Wiki, it might have the answer to your questions. If your question(s) were not answered, create an [Issues](https://github.com/AadarshDevi/FloatDataVisualizer/issues)
+
+1. Go to [Issues](https://github.com/AadarshDevi/FloatDataVisualizer/issues)
+2. Click **New Issue**
+3. Basic version of the Question in **Title**
+4. In the description ask your fully detailed question
+5. If any material is needed, please add them so others can have an easier time helping.
+6. Add the label: [![help](https://img.shields.io/badge/label-help-4bd0c4)](https://github.com/AadarshDevi/FloatDataVisualizer/labels/help)
+
 ## Future Updates
 
 ### Update 2.1
